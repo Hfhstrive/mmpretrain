@@ -11,6 +11,7 @@ from .multimodal_retrieval import (ImageToTextRetrievalInferencer,
 from .nlvr import NLVRInferencer
 from .visual_grounding import VisualGroundingInferencer
 from .visual_question_answering import VisualQuestionAnsweringInferencer
+from .image_regressor import ImageRegressionInferencer
 
 __all__ = [
     'init_model', 'inference_model', 'list_models', 'get_model', 'ModelHub',
@@ -18,5 +19,5 @@ __all__ = [
     'FeatureExtractor', 'ImageCaptionInferencer',
     'TextToImageRetrievalInferencer', 'VisualGroundingInferencer',
     'VisualQuestionAnsweringInferencer', 'ImageToTextRetrievalInferencer',
-    'BaseInferencer', 'NLVRInferencer'
+    'BaseInferencer', 'NLVRInferencer', 'ImageRegressionInferencer'
 ]
